@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 
 export function useClickCombo(sequence: string[], onSuccess: () => void) {
   const [currentIndex, setCurrentIndex] = useState(0)
-  const timeoutRef = useRef<NodeJS.Timeout>()
+  const timeoutRef = useRef<number>()
 
   useEffect(() => {
     const handleClick = (e: MouseEvent) => {

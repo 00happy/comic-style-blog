@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 
 export function useDoubleClick(onDoubleClick: () => void, delay = 300) {
-  const clickTimeout = useRef<NodeJS.Timeout>()
+  const clickTimeout = useRef<number>()
   const clickCount = useRef(0)
 
   const handleClick = () => {
